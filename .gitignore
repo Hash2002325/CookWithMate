@@ -1,0 +1,36 @@
+# Config with API key
+config.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+env/
+
+# Streamlit secrets
+.streamlit/
+
+# Generated files
+shopping_list.txt
+test_shopping.txt
+*.txt
+!requirements.txt
+!README.md
+
+# Test images (keep only one example)
+*.jpg
+*.png
+!fridge.jpg
+
+# YOLO models
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
