@@ -48,3 +48,6 @@ streamlit run app.py
 - **NLP**: Recipe generation and natural language understanding
 - **Agentic AI**: Autonomous function calling and decision-making
 
+## 🚀 Live Demo
+
+Try it now: https://cookwithmate-nsnubw86uyr6u4e8fyov7b.streamlit.app/
